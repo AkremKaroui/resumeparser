@@ -12,7 +12,7 @@ app.config['MAX_CONTENT_LENGTH'] = 4 * 1024 * 1024
 CORS(app)
 
 ALLOWED_EXTENSIONS = set(['txt', 'pdf', 'doc', 'docx'])
-UPLOAD_FOLDER = 'C:/Users/Akrem/Desktop/PFE/Ai/resume-parser/uploaded_cvs'
+UPLOAD_FOLDER = '/home/resumeparser/uploaded_cvs'
 
 
 def allowed_file(filename):
@@ -55,4 +55,4 @@ def analyze_skills():
         return resp
 
 
-app.run(port=8001)
+app.run(host="0.0.0.0", port=7500)
